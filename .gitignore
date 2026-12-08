@@ -1,0 +1,27 @@
+# Secrets
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local runtime data
+tahmin_gecmis.db
+gecmis_tahminler/*
+!gecmis_tahminler/.gitkeep
+teshis_cikti.txt
+
+# Auto-generated results (re-created by the app)
+csv/web_*.csv
+csv/apidom_*.csv
+csv/api_ornek/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
