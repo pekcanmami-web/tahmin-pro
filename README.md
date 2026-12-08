@@ -5,7 +5,7 @@ A desktop app that predicts the next 7 days of matches in the **Premier League, 
 > ⚠️ This is a statistics / portfolio project, **not betting advice**. In my own backtests the model trails the betting market, so use it as extra information, not as a decision tool.
 
 <!-- Add a screenshot: docs/screenshot.png -->
-<!-- ![Screenshot](docs/screenshot.png) -->
+![Screenshot](docs/screenshot.png)
 
 ## Features
 
@@ -42,7 +42,7 @@ gecmis_tahminler/   Dated prediction logs (created at runtime)
 ## Installation
 
 ```bash
-git clone https://github.com/<your-username>/tahmin-pro.git
+git clone https://github.com/pekcanmami-web/tahmin-pro.git
 cd tahmin-pro
 ```
 
